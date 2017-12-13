@@ -7,7 +7,6 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 # Hackathons
 
-
 ## BOFs
 
 ## Pre-Conference Activities
@@ -17,14 +16,10 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 ## Post-Conference Activities
 
-* 
-
 ## Accommodations
 
 * [[Hotels and Motels|hotels-and-motels-near-the-conference]]
-
 * [[Where People Are Staying|where-people-are-staying]]
-
 * [[Restaurants Near Conference Center or Hotel|restaurants]]
 
 ## Arrivals and Departures
