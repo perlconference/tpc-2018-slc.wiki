@@ -5,7 +5,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Lightning Talks Details|Lightning-Talks]]
 * [[Links To Slides|Links-To-Slides]]
 
-# Hackathons
+## Hackathons
 
 ## BOFs
 
