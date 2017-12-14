@@ -24,22 +24,22 @@ On the other side, people might want to come to a lightning talk when they would
 
 Still having trouble picking a topic, here are some suggestions:
 
-Why my favorite module is X.
-I want to do cool project X. Does anyone want to help?
-Successful Project: I did project X. It was a success. Here's how you could benefit.
-Failed Project: I did project X. It was a failure, and here's why.
-Heresy: People always say X, but they're wrong. Here's why.
-You All Suck: Here's what is wrong with the our community.
-Call to Action: Let's all do more of X / less of X.
-Wouldn't it be cool if X?
-Someone needs to do X.
-Wish List
-Why X was a mistake.
-Why X looks like a mistake, but isn't.
-What it's like to do X.
-Here's a useful technique that worked.
-Here's a technique I thought would be useful but didn't work.
-Why algorithm X sucks.
-Comparison of algorithms X and Y.
+* Why my favorite module is X.
+* I want to do cool project X. Does anyone want to help?
+* Successful Project: I did project X. It was a success. Here's how you could benefit.
+* Failed Project: I did project X. It was a failure, and here's why.
+* Heresy: People always say X, but they're wrong. Here's why.
+* You All Suck: Here's what is wrong with the our community.
+* Call to Action: Let's all do more of X / less of X.
+* Wouldn't it be cool if X?
+* Someone needs to do X.
+* Wish List
+* Why X was a mistake.
+* Why X looks like a mistake, but isn't.
+* What it's like to do X.
+* Here's a useful technique that worked.
+* Here's a technique I thought would be useful but didn't work.
+* Why algorithm X sucks.
+* Comparison of algorithms X and Y.
 
 Of course, you could give the talk on anything you wanted, whether or not it is on this list. If we get a full schedule of nothing but five minutes of ranting and raving on each topic, a good time will still be had by most.
