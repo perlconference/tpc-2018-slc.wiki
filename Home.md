@@ -13,6 +13,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 * [[Arrivals Dinner|arrivals-dinner]]
 * [[Alt Arrival Dinner|alt-arrival-dinner]]
+* [[Mormon Tabernacle Choir|mormon-tabernacle-choir]]
 
 ## Post-Conference Activities
 
