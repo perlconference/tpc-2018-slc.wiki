@@ -8,6 +8,9 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 ## Hackathons
 
 ## BOFs
+
+BOF stands for Birds of a Feather. These are informal get togethers planned by attendees and can be on any topic, technical or not.
+
 * [[Climbing Gym BOF]]
 
 ## Pre-Conference Activities
