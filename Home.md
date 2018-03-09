@@ -8,6 +8,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 ## Hackathons
 
 ## BOFs
+* [[Climbing Gym BOF]]
 
 ## Pre-Conference Activities
 
