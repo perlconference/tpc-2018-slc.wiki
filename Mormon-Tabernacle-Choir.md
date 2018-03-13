@@ -2,4 +2,6 @@ The [Mormon Tabernacle Choir](https://www.mormontabernaclechoir.org) is one of t
 
 Walt Mankowski will be organizing a trip to see Music & the Spoken Word on Sunday morning, June 17. The broadcast itself runs from 9:30-10 AM MT. Doors open at 8:25, and they do a complete run through before the broadcast. To get an idea of what to expect, you can watch many of their [previous broadcasts](https://m.youtube.com/playlist?list=PLXPFet_zDHioqFdePj-iFEIuUXUhxoIkN) on YouTube.
 
-More details to follow.
+Sign below if you're interested:
+
+* Walt Mankowski
