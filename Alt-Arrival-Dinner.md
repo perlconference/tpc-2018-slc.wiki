@@ -7,3 +7,7 @@ Please add your suggestions below:
 * [Himalayan Kitchen](http://www.himalayankitchen.com/) - 10 minute walk
 * [Este Pizzeria](http://www.estepizzaco.com/saltlakecity) - 15 minute walk
 * ...
+
+## Attending
+
+* Dave Rolsky (probably +1)
