@@ -1,7 +1,6 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
 * [TPC 2018 Home Page](http://www.perlconference.us/tpc-2018-slc/)
-* [TPC 2018 Schedule](http://www.perlconference.us/tpc-2018-slc/schedule/)
 * [[Lightning Talks Details|Lightning-Talks]]
 * [[Links To Slides|Links-To-Slides]]
 
