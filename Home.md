@@ -12,6 +12,7 @@ BOF stands for Birds of a Feather. These are informal get togethers planned by a
 
 * [[Climbing Gym BOF]]
 * [[Origami BOF]]
+* [[Bad Movie Night]]
 
 ## Pre-Conference Activities
 
