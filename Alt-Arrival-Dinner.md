@@ -10,6 +10,7 @@ Please add your suggestions below:
 
 ## Attending
 
-* Dave Rolsky (probably +1)
+* Dave Rolsky
+* Huey-Ling Chen
 * Lara Ortiz de Montellano
 * Victor Stevko
