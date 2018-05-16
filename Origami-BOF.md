@@ -7,3 +7,4 @@ When will it be? Definitely *not* during Bad Movie Night. Because of that restri
 Sign up here, and if you're bringing something, let us know:
 
 * DrForr (Bringing paper, teaching a bunch of models)
+* Doug Bell
