@@ -4,3 +4,5 @@ Sign up here:
 
 * Coke (Sunday PM, Thurs, Fri)
 * dmaestro (Sunday PM)
+* lizmat (Sunday evening, Thurs, Fri)(maybe other days possible too, if enough people say "works for me")
+* woolfy (Sunday evening, Thurs, Fri)(maybe other days possible too, if enough people say "works for me")
