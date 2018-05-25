@@ -1,4 +1,6 @@
-Anyone want to go climbing one night? Let's go after dinner (maybe around 7:30 or 8:00). We'll go to the [The Front Climbing Club](https://frontslc.com), which has some auto-belays set up so that anyone can climb, even folks who are totally new, without needing a person to belay them.
+We’ll meet in the lobby and head to [The Front Climbing Gym](https://frontslc.com/).
+
+They have auto-belays, so both totally new and experienced climbers can join us easily. Sign up on the wiki if you’d like to come.
 
 Sign up here if you're interested:
 
