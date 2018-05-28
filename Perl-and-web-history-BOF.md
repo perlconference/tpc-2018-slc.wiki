@@ -1,5 +1,9 @@
 **Date and time?** Aiming for Tuesday evening, June 19, after the Mixer. 
+
+
 **Location?** TBA
+
+
 **Will there be pizza?** If it's cool with the hotel and the organizers I will make sure there is pizza. Please do sign up below so I know roughly how much pizza to order.
 
 ---
