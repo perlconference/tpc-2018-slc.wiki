@@ -23,4 +23,5 @@ Although I will prepare the clips and a few slides, I hope others will bring top
 **Attending:** 
 
 [Michael Stevenson](https://hcommons.org/members/mstevenson/)
+
 [dha]
