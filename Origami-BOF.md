@@ -8,3 +8,4 @@ Sign up here, and if you're bringing something, let us know:
 
 * DrForr (Bringing paper, teaching a bunch of models)
 * Doug Bell
+* dha
