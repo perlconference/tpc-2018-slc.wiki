@@ -8,7 +8,7 @@
 
 ---
 
-Hello Perl friends! For this BOF I'd like to update whoever is interested about some Perl-related history work I’m doing, and talk about what the community might get out of such historical work. 
+Hello Perl friends! For this BOF I'd like to update whoever is interested about some Perl-related history work I’m doing, and start a conversation about what the community might get out of such historical work. 
 
 In particular I want to show clips from a short documentary I’m working on about [the Everything Engine](https://en.wikipedia.org/wiki/Everything_(software)), an open source web framework (before the term 'web framework' was used) built in Perl in 1998-1999. The doc touches on the histories of Slashdot, Everything2.com and Perlmonks.com, and includes interviews with Nate Oostendorp, Rob Malda, Tim Vroom, chromatic and (soon) several other notable members of the Perl and open source communities. 
 
