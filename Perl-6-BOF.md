@@ -7,3 +7,4 @@ Sign up here:
 * lizmat (Sunday evening, Thurs, Fri)(maybe other days possible too, if enough people say "works for me")
 * woolfy (Sunday evening, Thurs, Fri)(maybe other days possible too, if enough people say "works for me")
 * drforr (Any time other than Tuesday/Wednesday, Friday - Bad Movie Night and the Origami BOF take precedence.)
+* dha (similar restrictions as Drforr)
