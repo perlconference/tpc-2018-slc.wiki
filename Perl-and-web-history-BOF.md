@@ -1,4 +1,4 @@
-**Date and time?** Aiming for Monday evening, June 18, after the Mixer. 
+**Date and time?** Monday evening, June 18, after the Mixer. 
 
 
 **Location?** TBA
