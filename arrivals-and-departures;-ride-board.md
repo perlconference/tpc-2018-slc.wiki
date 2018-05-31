@@ -1,5 +1,9 @@
 # Arrivals
 
+## Saturday, June 16
+
+* 14.54 - DrForr, Delta 4632
+
 ## Sunday, June 17
 
 * 10:07 AM - Jim Keenan :airplane: JFK
@@ -14,3 +18,4 @@
 ## Friday, June 22
 
 * 11:44 PM - Coke
+* 22.20 - DrForr, Delta 1760
