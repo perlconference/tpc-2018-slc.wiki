@@ -2,8 +2,8 @@
 
 ## Friday, June 15
 
-* 9:19 PM - David Hand ✈️ DTW
-* 9:19 PM - Lena Hand ✈️ DTW
+* 9:19 PM - David Hand :airplane: DTW
+* 9:19 PM - Lena Hand :airplane: DTW
 
 ## Saturday, June 16
 
@@ -27,5 +27,5 @@
 
 ## Tuesday, June 26 
 
-* 11:10 AM - David Hand ✈️ DTW
-* 11:10 AM - Lena Hand ✈️ DTW
+* 11:10 AM - David Hand :airplane: DTW
+* 11:10 AM - Lena Hand :airplane: DTW
