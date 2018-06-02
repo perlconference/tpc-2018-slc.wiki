@@ -2,8 +2,8 @@
 
 ## Friday, June 15
 
-* 9:19 PM - David Hand :airplane: DTW
-* 9:19 PM - Lena Hand :airplane: DTW
+* 9:19 PM - Ptolemarch :airplane: DTW
+* 9:19 PM - Pebbles :airplane: DTW
 
 ## Saturday, June 16
 
@@ -27,5 +27,5 @@
 
 ## Tuesday, June 26 
 
-* 11:10 AM - David Hand :airplane: DTW
-* 11:10 AM - Lena Hand :airplane: DTW
+* 11:10 AM - Ptolemarch :airplane: DTW
+* 11:10 AM - Pebbles :airplane: DTW
