@@ -13,6 +13,7 @@
 
 * 10:07 AM - Jim Keenan :airplane: JFK
 * 10:24 AM - Coke
+* 4:15 PM - Dave Rolsky :airplane: MSP
 
 # Departures
 
@@ -24,6 +25,10 @@
 
 * 11:44 PM - Coke
 * 22.20 - DrForr, Delta 1760
+
+## Sunday, June 24
+
+* 12:00 PM - Dave Rolsky :airplane: MSP
 
 ## Tuesday, June 26 
 
