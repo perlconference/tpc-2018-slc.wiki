@@ -6,6 +6,7 @@ Please add your suggestions below:
 
 * [Himalayan Kitchen](http://www.himalayankitchen.com/) - 10 minute walk
 * [Este Pizzeria](http://www.estepizzaco.com/saltlakecity) - 15 minute walk
+* [Boltcutter](https://www.facebook.com/Boltcutter-298927773848102/) - 12 minute walk
 * ...
 
 ## Attending
