@@ -15,3 +15,4 @@ Please add your suggestions below:
 * Huey-Ling Chen
 * Lara Ortiz de Montellano
 * Victor Stevko
+* Walt Mankowski
