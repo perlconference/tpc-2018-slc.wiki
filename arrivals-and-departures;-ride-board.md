@@ -7,7 +7,7 @@
 
 ## Saturday, June 16
 
-* 12:55 - Randal Schwartz, Delta 2170 from LAX
+* 12:55 - Randal Schwartz, Delta 2170 :airplane: LAX
 * 14.54 - DrForr, Delta 4632
 
 ## Sunday, June 17
@@ -24,7 +24,7 @@
 
 ## Friday, June 22
 
-* 10:25 - Randal Schwartz, Delta 2378 to SAN
+* 10:25 - Randal Schwartz, Delta 2378 :airplane: SAN
 * 11:44 PM - Coke
 * 22.20 - DrForr, Delta 1760
 
