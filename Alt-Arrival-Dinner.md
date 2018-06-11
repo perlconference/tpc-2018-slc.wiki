@@ -1,5 +1,7 @@
 A smaller Sunday night dinner for up to 16 people. This will be at a vegan-friendly restaurant within walking distance of the hotel.
 
+We will depart from the hotel lobby at 6:30pm. You can also opt to meet us at the restaurant.
+
 Please sign up by the start of Friday, June 15 to guarantee your spot. I will make a reservation that day.
 
 ## Restaurant Ideas
