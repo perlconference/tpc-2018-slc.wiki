@@ -9,7 +9,7 @@
 
 * 12:55 - Randal Schwartz, Delta 2170 :airplane: LAX
 * 13:02 - Stevan Little, KLM Royal Dutch, KL6027 :airplane: AMS
-* 14.54 - DrForr, Delta 4632
+* 14.54 - DrForr, Delta 4632 :airplane: MSO
 
 ## Sunday, June 17
 
