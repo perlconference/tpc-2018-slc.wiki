@@ -6,3 +6,7 @@
 
 * Randal Schwartz (16-22)
 * Dave Rolsky (17-24)
+
+## Hilton Garden Inn Salt Lake City Downtown
+
+* Stevan Little (16-22)
