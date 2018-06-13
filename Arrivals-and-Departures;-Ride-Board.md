@@ -27,11 +27,8 @@
 
 * 10:25 - Randal Schwartz, Delta 2378 :airplane: SAN
 * 11:44 PM - Coke
-* 22.20 - DrForr, Delta 1760
-
-## Saturday, June 23
-
 * 21:00 - Stevan Little, KLM Royal Dutch, KL610 :airplane: AMS
+* 22.20 - DrForr, Delta 1760
 
 ## Sunday, June 24
 
