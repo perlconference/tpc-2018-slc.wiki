@@ -2,3 +2,4 @@ This is the details for the 2015 dinner.  There are not many venues in the area 
 
 http://www.yapcna.org/yn2015/wiki?node=ArrivalDinner
 
+(DrForr - Meeting in the hall and splitting into groups works well as long as you account for the fact that it's going to take at least an hour to form the virtual factions. I'm rather partial to Mongolian, and Charlie's has the advantage that it's 3 blocks from the venue, albeit away from the State Liquor Store :) [Cafe Rio](https://www.caferio.com/), [Red Rock Brewing](http://redrockbrewing.com/), [Squatters Pub](https://squatters.com/default.aspx), and [The Copper Onion](http://thecopperonion.com/home) are all within easy walking distance as well. 5 venues within 4 blocks might mean that load-balancing is an option. A party of 20 will usually mean about 2 hours' wait, so if we want to get served before 9pm then getting going at about 5 is a good idea.)
