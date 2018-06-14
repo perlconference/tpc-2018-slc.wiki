@@ -11,3 +11,7 @@
 ## Hilton Garden Inn Salt Lake City Downtown
 
 * Stevan Little (16-22)
+
+## Motel 6 Salt Lake City Downtown
+
+* Jim Keenan (17-21)
