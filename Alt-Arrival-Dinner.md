@@ -21,3 +21,5 @@ Please add your suggestions below:
 * Victor Stevko
 * Walt Mankowski
 * Stevan Little
+* Sawyer X
+* Mickey Nasriachi
