@@ -18,3 +18,4 @@ Attending the Bayou:
 * Brian Kelly
 * Rachel Kelly
 * Gloria & Larry Wall + 2
+* Brent Laabs (labster)
