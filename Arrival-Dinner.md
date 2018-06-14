@@ -1,8 +1,5 @@
-This is the details for the 2015 dinner.  There are not many venues in the area that can handle 20 let alone 50 people.  How many should we expect for the primary arrival dinner?  50?  Then start splitting off into groups of 20?
-
-http://www.yapcna.org/yn2015/wiki?node=ArrivalDinner
-
-(DrForr - Meeting in the hall and splitting into groups works well as long as you account for the fact that it's going to take at least an hour to form the virtual factions. I'm rather partial to Mongolian, and Charlie's has the advantage that it's 3 blocks from the venue, albeit away from the State Liquor Store :) [Cafe Rio](https://www.caferio.com/), [Red Rock Brewing](http://redrockbrewing.com/), [Squatters Pub](https://squatters.com/default.aspx), and [The Copper Onion](http://thecopperonion.com/home) are all within easy walking distance as well. 5 venues within 4 blocks might mean that load-balancing is an option. A party of 20 will usually mean about 2 hours' wait, so if we want to get served before 9pm then getting going at about 5 is a good idea.)
+Unfortunately there are not many venues near the hotel that can handle over 20 people.  If we get more than 20 people to sign up, we may have to contact more venues.  So far we've contacted the Bayou to have at least one group of 10-20 go there.  If we need to contact more venues for other parties, we should review 
+http://www.yapcna.org/yn2015/wiki?node=ArrivalDinner for options.  (I will contact another venue of this one for t he Bayou fills up by Friday -- Brian Mielke).
 
 [The Bayou](https://duckduckgo.com/?q=Bayou+restaurant+Salt+Lake+City+UT&t=canonical&ulexp=&ia=places)
 Address: 645 S State St, Salt Lake City, UT 84111
