@@ -10,6 +10,7 @@
 * 12:55 - Randal Schwartz, Delta 2170 :airplane: LAX
 * 13:02 - Stevan Little, KLM Royal Dutch, KL6027 :airplane: AMS
 * 14.54 - DrForr, Delta 4632 :airplane: MSO
+* ~18.00 - Joelle Maslak :car: from Denver (contact jmaslak if interested in carpooling)
 
 ## Sunday, June 17
 
@@ -29,6 +30,10 @@
 * 11:44 PM - Coke
 * 21:00 - Stevan Little, KLM Royal Dutch, KL610 :airplane: AMS
 * 22.20 - DrForr, Delta 1760
+
+## Saturday, June 23
+
+* ~9:00 - Joelle Maslak :car: to Denver (contact jmaslak if interested in carpooling)
 
 ## Sunday, June 24
 
