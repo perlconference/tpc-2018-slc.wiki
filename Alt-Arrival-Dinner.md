@@ -1,3 +1,5 @@
+Date: Sunday, June 17
+
 A smaller Sunday night dinner for up to 16 people. This will be at a vegan-friendly restaurant within walking distance of the hotel.
 
 We will depart from the hotel lobby at 6:30pm. You can also opt to meet us at the restaurant.
