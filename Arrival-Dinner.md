@@ -27,3 +27,5 @@ Attending the Bayou:
 * Chas. Owens (cowens)
 * Randal L. Schwartz (merlyn)
 * Hesham Yousef
+* Todd Rinaldo [toddr]
+* Nicolas Rochelemagne [atoomic]
