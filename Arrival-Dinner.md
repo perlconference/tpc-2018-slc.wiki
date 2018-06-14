@@ -14,3 +14,4 @@ Phone: +1-801-961-8400
 
 Attending:
 * Jim Keenan (kid51)
+* Joelle Maslak (jmaslak)
