@@ -11,6 +11,7 @@
 * 13:02 - Stevan Little, KLM Royal Dutch, KL6027 :airplane: AMS
 * 14.54 - DrForr, Delta 4632 :airplane: MSO
 * 17:30 - Labster, Southwest 3709 🛩 BUR
+* 16:18 - Michael Hamlin :airplane: MSP
 * ~18.00 - Joelle Maslak :car: from Denver (contact jmaslak if interested in carpooling)
 
 ## Sunday, June 17
