@@ -19,3 +19,4 @@ Attending the Bayou:
 * Rachel Kelly
 * Gloria & Larry Wall + 2
 * Brent Laabs (labster)
+* Kate Kirby
