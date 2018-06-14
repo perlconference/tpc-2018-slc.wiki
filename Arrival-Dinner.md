@@ -21,3 +21,4 @@ Attending the Bayou:
 * Brent Laabs (labster)
 * Kate Kirby
 * Michael Hamlin
+* Dave Jacoby
