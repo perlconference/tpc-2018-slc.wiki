@@ -23,3 +23,4 @@ Attending the Bayou:
 * Michael Hamlin
 * Dave Jacoby
 * Chas. Owens (cowens)
+* Randal L. Schwartz (merlyn)
