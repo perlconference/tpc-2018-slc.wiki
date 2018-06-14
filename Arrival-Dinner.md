@@ -20,3 +20,4 @@ Attending the Bayou:
 * Gloria & Larry Wall + 2
 * Brent Laabs (labster)
 * Kate Kirby
+* Michael Hamlin
