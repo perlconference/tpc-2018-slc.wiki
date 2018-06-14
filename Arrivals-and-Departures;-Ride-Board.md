@@ -2,6 +2,7 @@
 
 ## Friday, June 15
 
+* 18:55 - lizmat & woolfy, KLM Royal Dutch :airplane: AMS
 * 9:19 PM - Ptolemarch :airplane: DTW
 * 9:19 PM - Pebbles :airplane: DTW
 
@@ -46,6 +47,10 @@
 ## Sunday, June 24
 
 * 12:00 PM - Dave Rolsky :airplane: MSP
+
+## Monday, June 25
+
+* 15:04 - lizmat & woolfy, KLM Royal Dutch :airplane: AMS
 
 ## Tuesday, June 26 
 
