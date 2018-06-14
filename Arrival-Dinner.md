@@ -17,3 +17,4 @@ Attending the Bayou:
 * Matthew Persico
 * Brian Kelly
 * Rachel Kelly
+* Gloria & Larry Wall + 2
