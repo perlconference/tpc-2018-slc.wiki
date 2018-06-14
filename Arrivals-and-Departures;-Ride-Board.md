@@ -37,6 +37,7 @@
 
 * 10:25 - Randal Schwartz, Delta 2378 :airplane: SAN
 * 11:44 PM - Coke
+* 13:10 - Todd Rinaldo :airplane: UA 1461
 * 12:50 - Labster - Southwest 641 BUR
 * 21:00 - Stevan Little, KLM Royal Dutch, KL610 :airplane: AMS
 * 22.20 - DrForr, Delta 1760
