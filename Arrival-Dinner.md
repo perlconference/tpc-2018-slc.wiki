@@ -3,3 +3,14 @@ This is the details for the 2015 dinner.  There are not many venues in the area 
 http://www.yapcna.org/yn2015/wiki?node=ArrivalDinner
 
 (DrForr - Meeting in the hall and splitting into groups works well as long as you account for the fact that it's going to take at least an hour to form the virtual factions. I'm rather partial to Mongolian, and Charlie's has the advantage that it's 3 blocks from the venue, albeit away from the State Liquor Store :) [Cafe Rio](https://www.caferio.com/), [Red Rock Brewing](http://redrockbrewing.com/), [Squatters Pub](https://squatters.com/default.aspx), and [The Copper Onion](http://thecopperonion.com/home) are all within easy walking distance as well. 5 venues within 4 blocks might mean that load-balancing is an option. A party of 20 will usually mean about 2 hours' wait, so if we want to get served before 9pm then getting going at about 5 is a good idea.)
+
+
+[The Bayou](https://duckduckgo.com/?q=Bayou+restaurant+Salt+Lake+City+UT&t=canonical&ulexp=&ia=places)
+Address: 645 S State St, Salt Lake City, UT 84111
+
+Phone: +1-801-961-8400
+
+[7 minute walk from Little America Hotel](https://www.google.com/maps/dir/The+Little+America+Hotel+-+Salt+Lake+City,+500+Main+St,+Salt+Lake+City,+UT+84101/645+State+St,+Salt+Lake+City,+UT+84111/@40.7562821,-111.89194,17z/am=t/data=!4m14!4m13!1m5!1m1!1s0x8752f510c9070dff:0xf092438ab0b50434!2m2!1d-111.891729!2d40.757416!1m5!1m1!1s0x8752f5166c0ceb3d:0xe3f6c518cf5ff611!2m2!1d-111.8877629!2d40.7551291!3e2)
+
+Attending:
+* Jim Keenan (kid51)
