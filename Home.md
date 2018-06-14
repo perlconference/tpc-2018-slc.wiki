@@ -43,6 +43,6 @@ BOF stands for Birds of a Feather. These are informal get togethers planned by a
 
 ## Travel
 
-* [[Conference Venue and Parking Near Conference Center|Conference-Venue-and-Parking-Near-Conference-Center;-weather]]
-* [[Weather|Conference-Venue-and-Parking-Near-Conference-Center;-weather]]
+* [[Conference Venue and Parking Near Conference Center|Conference-Venue-and-Parking-Near-Conference-Center]]
+* [[Weather]]
 * [[Transportation Alerts|Transportation-Alerts]]
