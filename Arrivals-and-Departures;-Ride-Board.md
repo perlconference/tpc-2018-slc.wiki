@@ -18,9 +18,14 @@
 
 * 10:07 AM - Jim Keenan :airplane: JFK
 * 10:24 AM - Coke
+* 2:32 PM - Matthew Persico :airplane: JFK
 * 4:15 PM - Dave Rolsky :airplane: MSP
 
 # Departures
+
+## Wednesday, June 20
+
+* 11:55PM - Matthew Persico :airplane: JFK
 
 ## Thursday, June 21
 
