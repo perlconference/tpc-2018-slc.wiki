@@ -22,3 +22,4 @@ Attending the Bayou:
 * Kate Kirby
 * Michael Hamlin
 * Dave Jacoby
+* Chas. Owens (cowens)
