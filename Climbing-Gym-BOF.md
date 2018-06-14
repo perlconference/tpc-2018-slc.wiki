@@ -9,3 +9,4 @@ Speed things up by [signing their waiver online](https://frontslc.com/ws/visit/w
 Sign up here if you're interested:
 
 * Dave Rolsky
+* Dave Jacoby
