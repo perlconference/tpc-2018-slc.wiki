@@ -1,3 +1,5 @@
+Date: Sunday, June 17
+
 Unfortunately there are not many venues near the hotel that can handle over 20 people.  If we get more than 20 people to sign up, we may have to contact more venues.  So far we've contacted the Bayou to have at least one group of 10-20 go there.  If we need to contact more venues for other parties, we should review 
 http://www.yapcna.org/yn2015/wiki?node=ArrivalDinner for options.  (I will contact another venue of this one for t he Bayou fills up by Friday -- Brian Mielke).
 
