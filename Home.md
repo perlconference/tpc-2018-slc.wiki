@@ -19,7 +19,7 @@ BOF stands for Birds of a Feather. These are informal get togethers planned by a
 
 ## Pre-Conference Activities
 
-* [[Arrivals Dinner|arrivals-dinner]]
+* [[Arrival Dinner|arrival-dinner]]
 * [[Alt Arrival Dinner|alt-arrival-dinner]]
 * [[Mormon Tabernacle Choir|mormon-tabernacle-choir]]
 
