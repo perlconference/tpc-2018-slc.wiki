@@ -1,4 +1,4 @@
-**Date and time?** 7pm Monday evening, June 18, after the Mixer. 
+**Date and time?** 7:30pm Monday evening, June 18, after the Mixer. 
 
 
 **Location?** Hotel lobby - from there we'll head to whichever room I'm able to book.
