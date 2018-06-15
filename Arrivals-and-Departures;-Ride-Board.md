@@ -18,6 +18,7 @@
 ## Sunday, June 17
 
 * 10:07 AM - Jim Keenan :airplane: JFK
+* 10:22 AM - Chas. Owens (cowens) :airplane: LAX
 * 10:24 AM - Coke
 * 2:07 PM - Todd Rinaldo  :airplane: UA 6230
 * 2:32 PM - Matthew Persico :airplane: JFK
