@@ -14,7 +14,7 @@ Please note that there are special restrictions at The Bayou since it is a fully
 Attending the Bayou:
 * Jim Keenan (kid51)
 * Joelle Maslak (jmaslak)
-* Brian Mielke
+* [Brian Mielke] (/bbmielke)
 * Matthew Persico
 * Brian Kelly
 * Rachel Kelly
