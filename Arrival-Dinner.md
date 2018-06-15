@@ -29,3 +29,4 @@ Attending the Bayou:
 * Hesham Yousef
 * [Nicolas Rochelemagne](/atoomic)
 * [Todd Rinaldo](/toddr)
+* [Jeff Goff](/drforr) (#20)
