@@ -33,7 +33,7 @@
 ## Thursday, June 21
 
 * 10:40 AM - Jim Keenan :airplane: EWR
-
+* 5:15 PM - Chas. Owens (cowens) :airplane: IAD
 ## Friday, June 22
 
 * 10:25 - Randal Schwartz, Delta 2378 :airplane: SAN
