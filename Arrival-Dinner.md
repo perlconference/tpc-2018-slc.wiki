@@ -14,7 +14,7 @@ Please note that there are special restrictions at The Bayou since it is a fully
 Attending the Bayou:
 * Jim Keenan (kid51)
 * Joelle Maslak (jmaslak)
-* [Brian Mielke] (/bbmielke)
+* [Brian Mielke](/bbmielke)
 * Matthew Persico
 * Brian Kelly
 * Rachel Kelly
@@ -37,7 +37,7 @@ Here are the details for Whiskey Street:
 
 This place has the same 21+ restriction that the Bayou has.
 
-[Whiskey Street] (https://www.google.com/maps/place/Whiskey+Street+Cocktails+%26+Dining/@40.762149,-111.8930417,17z/data=!3m1!4b1!4m5!3m4!1s0x8752f5103caa7c99:0xe1de10a592671e40!8m2!3d40.762145!4d-111.890853)
+[Whiskey Street](https://www.google.com/maps/place/Whiskey+Street+Cocktails+%26+Dining/@40.762149,-111.8930417,17z/data=!3m1!4b1!4m5!3m4!1s0x8752f5103caa7c99:0xe1de10a592671e40!8m2!3d40.762145!4d-111.890853)
 
 323 Main St, Salt Lake City, UT 84111 
 
@@ -45,4 +45,4 @@ Phone: +1-801-433-1371
 
 Another place likely to be open and close to the hotel with decent pizza and opened late is:
 
-[Pie Hole] (https://www.google.com/maps/place/Pie+Hole/@40.7615775,-111.8915354,16.92z/data=!4m5!3m4!1s0x8752f511bd0155a5:0xe1b078c687c94ebe!8m2!3d40.761619!4d-111.888534)
+[Pie Hole](https://www.google.com/maps/place/Pie+Hole/@40.7615775,-111.8915354,16.92z/data=!4m5!3m4!1s0x8752f511bd0155a5:0xe1b078c687c94ebe!8m2!3d40.761619!4d-111.888534)
