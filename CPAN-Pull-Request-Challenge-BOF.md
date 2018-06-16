@@ -15,4 +15,5 @@ Here's some links to get you started:
 
 Attendees:
 - Kivanc (kyzn)
+- Pedro (pedropablorj)
 - *[add your name here]*
