@@ -21,14 +21,13 @@ Attending the Bayou:
 * Gloria & Larry Wall + 2
 * Brent Laabs (labster)
 * Kate Kirby
-* Michael Hamlin
 * Dave Jacoby
 * Chas. Owens (cowens)
 * Randal L. Schwartz (merlyn)
 * Hesham Yousef
 * [Nicolas Rochelemagne](/atoomic)
 * [Todd Rinaldo](/toddr)
-* [Jeff Goff](/drforr) (#20)
+* [Jeff Goff](/drforr) (#19)
 
 
 Since it appears that we are filling up fast with 19 and counting, I contacted a few other places tonight and confirmed that Whiskey Street will be open on Sunday.  They do not take reservations and from my experience with this venue it may be able to handle a party of about 10 in size.  It's a bit noisy, but the food and drinks are good.  It's really close to Little America.  We're likely to have to split the group up before leaving Little America.  I'll try to get to the hotel by 6pm.  (I'm local to the SL Valley.) I'll try to help coordinate different restaurants for different sized parties if it gets to that point of too many people needing to grab a meal.
