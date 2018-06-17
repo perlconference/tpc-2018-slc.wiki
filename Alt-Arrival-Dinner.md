@@ -26,6 +26,6 @@ Added a reservation for 8-10 at 7pm
 5. Kivanc Yazan
 6. Gerda Shank
 7. Sterling Hanenkamp
-8.
-9.
+8. Val Kalesnik
+9. Ben Grimm
 10.
