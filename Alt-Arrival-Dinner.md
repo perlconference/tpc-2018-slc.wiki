@@ -14,8 +14,7 @@ We have a reservation at [Himalayan Kitchen](http://www.himalayankitchen.com/) l
 * Stevan Little
 * Sawyer X
 * Mickey Nasriachi
-* Jim Brandt
-* Pat Natali 
+* Jim Brandt 
 
 ## Alt-dinner overflow
 Added a reservation for 8-10 at 7pm
