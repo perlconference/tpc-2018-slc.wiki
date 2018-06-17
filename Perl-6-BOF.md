@@ -8,3 +8,5 @@ Sign up here:
 * woolfy (Sunday evening, Thurs, Fri)(maybe other days possible too, if enough people say "works for me")
 * drforr (Any time other than Tuesday/Wednesday, Friday - Bad Movie Night and the Origami BOF take precedence.)
 * dha (similar restrictions as Drforr)
+
+We'll meet in the lobby Sunday (for starters) at 6PM, any who are interested, and find a place!
