@@ -27,4 +27,4 @@ Added a reservation for 8-10 at 7pm
 7. Sterling Hanenkamp
 8. Val Kalesnik
 9. Ben Grimm
-10.
+10. Miguel Ceballos
