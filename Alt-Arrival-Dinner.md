@@ -22,8 +22,8 @@ Added a reservation for 8-10 at 7pm
 1. Andrew Grangaard
 2. +1
 3. David Farrell
-4.
-5.
+4. Jeff Culverhouse
+5. Kivanc Yazan
 6.
 7.
 8.
