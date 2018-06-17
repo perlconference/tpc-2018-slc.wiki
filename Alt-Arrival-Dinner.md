@@ -6,15 +6,15 @@ We have a reservation at [Himalayan Kitchen](http://www.himalayankitchen.com/) l
 
 ## Attending
 
-* Dave Rolsky
-* Huey-Ling Chen
-* Lara Ortiz de Montellano
-* Victor Stevko
-* Walt Mankowski
-* Stevan Little
-* Sawyer X
-* Mickey Nasriachi
-* Jim Brandt 
+1. Dave Rolsky
+2. Huey-Ling Chen
+3. Lara Ortiz de Montellano
+4. Victor Stevko
+5. Walt Mankowski
+6. Stevan Little
+7. Sawyer X
+8. Mickey Nasriachi
+9. Jim Brandt 
 
 ## Alt-dinner overflow
 Added a reservation for 8-10 at 7pm
