@@ -24,8 +24,8 @@ Added a reservation for 8-10 at 7pm
 3. David Farrell
 4. Jeff Culverhouse
 5. Kivanc Yazan
-6.
-7.
+6. Gerda Shank
+7. Sterling Hanenkamp
 8.
 9.
 10.
