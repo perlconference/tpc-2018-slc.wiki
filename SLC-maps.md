@@ -5,3 +5,5 @@
 [Salt Lake City Airport Ground Transportation](https://slcairport.com/parking-and-transportation/ground-transportation/)
 
 [TRAX/Light Rail from SLC Airport to Little America Hotel vicinity](https://slcairport.com/parking-and-transportation/public-transportation/)
+
+Courthouse station on TRAX Green Line, 450 S Main Street, is one block north of Little America Hotel.
