@@ -21,7 +21,7 @@ We have a reservation at [Himalayan Kitchen](http://www.himalayankitchen.com/) l
 Added a reservation for 8-10 at 7pm
 1. Andrew Grangaard
 2. +1
-3.
+3. David Farrell
 4.
 5.
 6.
