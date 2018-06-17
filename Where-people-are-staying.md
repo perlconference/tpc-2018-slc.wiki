@@ -7,6 +7,7 @@
 * Joelle Maslak (16-23)
 * Randal Schwartz (16-22)
 * Dave Rolsky (17-24)
+* Doug Schrag [dmaestro] (16-21)
 
 ## Hilton Garden Inn Salt Lake City Downtown
 
