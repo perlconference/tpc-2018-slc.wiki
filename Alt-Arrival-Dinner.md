@@ -16,4 +16,16 @@ We have a reservation at [Himalayan Kitchen](http://www.himalayankitchen.com/) l
 * Mickey Nasriachi
 * Jim Brandt
 * Pat Natali 
-* Andrew Grangaard +1
+
+## Alt-dinner overflow
+Added a reservation for 8-10 at 7pm
+1. Andrew Grangaard
+2. +1
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
