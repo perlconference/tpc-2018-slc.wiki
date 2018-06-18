@@ -19,6 +19,7 @@ BOF stands for Birds of a Feather. These are informal get togethers planned by a
 * [[Board Game Night BOF]]
 * [[CPAN Pull Request Challenge BOF]]
 * [[Amateur Satcomm BOF]]
+* [[Davids of Perl BOF]]
 
 ## Pre-Conference Activities
 
