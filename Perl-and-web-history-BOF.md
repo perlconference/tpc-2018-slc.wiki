@@ -1,10 +1,10 @@
-**Date and time?** 7:30pm Monday evening, June 18, after the Mixer. 
+**Date and time?** Postponed to *Tuesday evening* at 7:30pm
 
 
-**Location?** Hotel lobby - from there we'll head to whichever room I'm able to book.
+**Location?** Speaker's room
 
 
-**Will there be pizza?** ~~If it's cool with the hotel and the organizers I will make sure there is pizza. Please do sign up below so I know roughly how much pizza to order.~~ Pizza in the meeting room would go against hotel policy, and there will be food at the mixer. Still, I'm not giving up quite yet on the pizza and am working on an alternative plan.
+**Will there be pizza?** ~~If it's cool with the hotel and the organizers I will make sure there is pizza. Please do sign up below so I know roughly how much pizza to order.~~ Unfortunately, there will be no pizza, but dessert and drinks will be available in the ballroom.
 
 ---
 
