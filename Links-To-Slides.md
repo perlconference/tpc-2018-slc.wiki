@@ -1,1 +1,5 @@
-.
+* James E Keenan, **Testing CPAN against the Perl 5 Core Distribution: Where Do We Stand?** (Monday, June 18, 1:30 pm)
+
+** [Slides: http://thenceforward.net/perl/yapc/TPC-NA-2018/slides/](http://thenceforward.net/perl/yapc/TPC-NA-2018/slides/)
+
+** [Text (PDF): http://thenceforward.net/perl/yapc/TPC-NA-2018/test-against-dev.pdf](http://thenceforward.net/perl/yapc/TPC-NA-2018/test-against-dev.pdf)
