@@ -25,4 +25,5 @@ Although I will prepare the clips and a few slides, I hope others will bring top
 [Michael Stevenson](https://hcommons.org/members/mstevenson/)
 
 [dha]
+
 Joelle Maslak (JMASLAK)
