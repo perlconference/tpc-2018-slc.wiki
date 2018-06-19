@@ -1,10 +1,6 @@
-**Date and time?** Postponed to *Tuesday evening* at 7:30pm
+**Date and time?** Postponed to *Tuesday evening* at 5:30pm, after the lightning talks
 
-
-**Location?** Speaker's room (across from registration room)
-
-
-**Will there be pizza?** ~~If it's cool with the hotel and the organizers I will make sure there is pizza. Please do sign up below so I know roughly how much pizza to order.~~ Unfortunately, there will be no pizza, but dessert and drinks will be available in the ballroom.
+**Location?** Idaho Room
 
 ---
 
