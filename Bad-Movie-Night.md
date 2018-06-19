@@ -8,6 +8,8 @@ Further developments: Your fearless leaders are going off to see Space Mutiny. F
 
 Announcements will be made with more details. If, in the meantime, you have questions, find dha or Drforr and we will hopefully have answers.
 
+TRANSPORT: Google maps says the movie theatre is about 12 minutes away. So, my thought is we meet n the lobby around 6:45pm (or maybe 6:40) and either drive over - if people have cars - or car service - if they don’t.
+
 * dha (David H. Adler)
 * drforr
 * woolfy (Wendy)(pending obligations, hmm)
