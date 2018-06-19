@@ -23,3 +23,6 @@
 
 * Joelle Tori Maslak, **Open Up Your Open Source Module** (Tuesday, Lightning Talk)
     * Slides (PDF/PPTX): https://github.com/jmaslak/OpenYourOpenSourceSlides
+
+* Sterling Hanenkamp, **Raspberry Pi + Arduino + Perl 6 = Fewer Interruptions**
+    * Slides (PDF): https://drive.google.com/file/d/100m8WstEhQt--m3_OuYe7CaIj_FyY0aB/view?usp=sharing
