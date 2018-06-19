@@ -12,3 +12,5 @@
 
   * [Slides (HTML): https://www.nrdvana.net/presentations/tpc-na-2018/slides.html](https://www.nrdvana.net/presentations/tpc-na-2018/slides.html)
 
+* Bruce Gray (Util), Perl 6 and the Emergent Program.* (Tuesday, June 19, 9:00 am)
+    * http://hack.p6c.org/~util/talks/TPC_-_The_Perl_Conference/
