@@ -7,3 +7,8 @@
 * Charles McGarvey, **Event-driven programming in Perl** (Monday, June 18, 2:00 pm)
 
   * [Slides (HTML): https://chazmcgarvey.github.io/talk-event-driven-programming-in-perl](https://chazmcgarvey.github.io/talk-event-driven-programming-in-perl)
+
+* Michael Conrad, **Building the Graphics of the DeLorean Digital Dash** (Monday, June 18, 3:00 pm)
+
+  * [Slides (HTML): https://www.nrdvana.net/presentations/tpc-na-2018/slides.html](https://www.nrdvana.net/presentations/tpc-na-2018/slides.html)
+
