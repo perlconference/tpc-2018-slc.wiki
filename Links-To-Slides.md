@@ -20,3 +20,6 @@
 
 * Andrew Rodland, **Fatpack it! Full-featured Perl apps in a single file** (Tuesday, June 19, 2:30 pm)
     * [Slides (HTML): http://cleverdomain.org/yapc2018/](http://cleverdomain.org/yapc2018/)
+
+* Joelle Tori Maslak, **Open Up Your Open Source Module** (Tuesday, Lightning Talk)
+    * Slides (PDF/PPTX): https://github.com/jmaslak/OpenYourOpenSourceSlides
