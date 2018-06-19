@@ -17,3 +17,6 @@
 
 * Nicolas R XS by example
     * (https://t.co/6dGuezBbJr?amp=1)
+
+* Andrew Rodland, **Fatpack it! Full-featured Perl apps in a single file** (Tuesday, June 19, 2:30 pm)
+    * [Slides (HTML): http://cleverdomain.org/yapc2018/](http://cleverdomain.org/yapc2018/)
