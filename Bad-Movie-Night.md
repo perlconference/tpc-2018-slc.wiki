@@ -8,7 +8,7 @@ Further developments: Your fearless leaders are going off to see Space Mutiny. F
 
 Announcements will be made with more details. If, in the meantime, you have questions, find dha or Drforr and we will hopefully have answers.
 
-TRANSPORT: Google maps says the movie theatre is about 12 minutes away. So, my thought is we meet n the lobby around 6:45pm (or maybe 6:40) and either drive over - if people have cars - or car service - if they don’t.
+TRANSPORT: Google maps says the movie theatre is about 12 minutes away. So, my thought is we meet in the lobby around 6:30pm and start sorting out if we have enough cars to take everyone over or if we need to call a car service. Then at 6:40 we'll start heading to cars/calling car services, giving us plenty of time to get over to the theatre.
 
 * dha (David H. Adler)
 * drforr
