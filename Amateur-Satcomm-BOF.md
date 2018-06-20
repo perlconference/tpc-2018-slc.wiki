@@ -47,3 +47,10 @@ TBA
 ### Passes
 TBA
 ### Interested
+
+## Results
+
+### Tuesday Evening NOAA 15
+
+![](https://i.imgur.com/3iJOjU2.jpg) (Raw image, thermal IR and visible)
+![](https://i.imgur.com/X95jSwP.jpg) (False color)
