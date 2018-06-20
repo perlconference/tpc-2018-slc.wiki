@@ -9,7 +9,6 @@ If you would like to be a spectator to this nerdshow, or if you're a licensed ha
 * 6:55pm-7:07pm: XW-2C (linear), 57°
 * 7:16pm-7:29pm: CAS-4B (linear), 70°
 * 8:13pm-8:29pm: NOAA 18 (weather), 52°
-### Interested
 
 ## Tuesday Evening
 ### Passes
@@ -20,7 +19,7 @@ If you would like to be a spectator to this nerdshow, or if you're a licensed ha
 * 8:49pm-9:02pm: AO-85 (FM), 52°
 * 10:33pm-10:45pm: AO-92 (FM), 79°
 * 11:08pm-11:23pm: SO-50 (FM), 82°
-### Interested
+### [Results](https://github.com/perlconference/tpc-2018-slc/wiki/Amateur-Satcomm-BOF#results)
 
 ## Wednesday Lunch
 ### Passes
