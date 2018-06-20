@@ -19,7 +19,7 @@ If you would like to be a spectator to this nerdshow, or if you're a licensed ha
 * 8:49pm-9:02pm: AO-85 (FM), 52°
 * 10:33pm-10:45pm: AO-92 (FM), 79°
 * 11:08pm-11:23pm: SO-50 (FM), 82°
-### [Results](https://github.com/perlconference/tpc-2018-slc/wiki/Amateur-Satcomm-BOF#results)
+### [Results](#tuesday-evening-1)
 
 ## Wednesday Lunch
 ### Passes
@@ -51,7 +51,7 @@ TBA
 
 ### Tuesday Evening
 
-Bill KB3WJI and Joelle N7XUC joined and we received a nice earth picture off of the NOAA 15 weather satellite.
+Bill KB3WJI and Joelle N7XUC joined, and while we didn't make any QSOs, we received a nice earth picture off of the NOAA 15 weather satellite (below) and some packets from the packet repeater PSAT.
 
 ![](https://i.imgur.com/3iJOjU2.jpg) (Raw image, thermal IR and visible)
 ![](https://i.imgur.com/X95jSwP.jpg) (False color)
