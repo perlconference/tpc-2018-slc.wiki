@@ -11,3 +11,4 @@ Sign up here if you're interested:
 * Dave Rolsky
 * Dave Jacoby
 * Stevan Little
+* Niall Durham
