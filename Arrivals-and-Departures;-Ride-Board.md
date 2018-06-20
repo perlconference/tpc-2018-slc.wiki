@@ -33,7 +33,7 @@
 ## Thursday, June 21
 
 * 10:40 AM - Jim Keenan :airplane: EWR
-* 11:54 AM - Walt Mankowski AA 1541 ✈️ DFW, AA 2334 ✈️ PHL
+* 11:54 AM - Walt Mankowski AA 1541 :airplane: DFW, AA 2334 :airplane: PHL
 * 5:15 PM - Chas. Owens (cowens) :airplane: IAD
 ## Friday, June 22
 
