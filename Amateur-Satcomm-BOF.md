@@ -54,4 +54,4 @@ TBA
 Bill KB3WJI and Joelle N7XUC joined, and while we didn't make any QSOs, we received a nice earth picture off of the NOAA 15 weather satellite (below) and some packets from the packet repeater PSAT.
 
 ![](https://i.imgur.com/3iJOjU2.jpg) (Raw image, thermal IR and visible)
-![](https://i.imgur.com/X95jSwP.jpg) (False color)
+![](https://i.imgur.com/qOMZJ58.jpg) (False color)
