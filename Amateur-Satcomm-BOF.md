@@ -50,7 +50,9 @@ TBA
 
 ## Results
 
-### Tuesday Evening NOAA 15
+### Tuesday Evening
+
+Bill KB3WJI and Joelle N7XUC joined and we received a nice earth picture off of the NOAA 15 weather satellite.
 
 ![](https://i.imgur.com/3iJOjU2.jpg) (Raw image, thermal IR and visible)
 ![](https://i.imgur.com/X95jSwP.jpg) (False color)
