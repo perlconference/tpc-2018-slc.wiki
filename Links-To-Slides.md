@@ -29,3 +29,6 @@
 
 * Sterling Hanenkamp, **Raspberry Pi + Arduino + Perl 6 = Fewer Interruptions**
     * Slides (PDF): https://drive.google.com/file/d/100m8WstEhQt--m3_OuYe7CaIj_FyY0aB/view?usp=sharing
+
+* Promises and more in Perl 6
+    * Slides (PDF): https://drive.google.com/file/d/10ZjQVKuSnd0Z9lyWDDLdPHDIaI_t9ZMM/view?usp=sharing
