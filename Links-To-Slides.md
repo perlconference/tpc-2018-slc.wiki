@@ -20,6 +20,10 @@
 * Sterling Hanenkamp, **Raspberry Pi + Arduino + Perl 6 = Fewer Interruptions** (Monday, June 18, 4:10 PM)
     * Slides (PDF): https://drive.google.com/file/d/100m8WstEhQt--m3_OuYe7CaIj_FyY0aB/view?usp=sharing
 
+* Buddy Burden, **Making Dates Easy(er) in Perl** (Monday, June 18, 5:10 PM)
+    * Slides with speaker notes (PDF): [YAPC (shorter) version](https://www.dropbox.com/s/y2t25zpabs2j2ex/Making%20Dates%20Easy%28er%29%20in%20Perl%20%5BYAPC%20version%5D.pdf?dl=0)
+    * Slides with speaker notes (PDF): [long (unabridged) version](https://www.dropbox.com/s/9pyrgp316eym5xn/Making%20Dates%20Easy%28er%29%20in%20Perl%20%5Blong%20version%5D.pdf?dl=0)
+
 * Bruce Gray (Util), **Perl 6 and the Emergent Program** (Tuesday, June 19, 9:00 am)
     * http://hack.p6c.org/~util/talks/TPC_-_The_Perl_Conference/
 
