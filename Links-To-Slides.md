@@ -30,8 +30,9 @@
 * Nicolas R (atoomic), **XS by example** (Tuesday, June 19, 9:00 am)
     * (https://t.co/6dGuezBbJr?amp=1)
 
-* Wil Coleda, **Promises and more in Perl 6** (Tuesday, June 19, 10:10 am)
+* Will Coleda, **Promises and more in Perl 6** (Tuesday, June 19, 10:10 am)
     * Slides (PDF): https://drive.google.com/file/d/10ZjQVKuSnd0Z9lyWDDLdPHDIaI_t9ZMM/view?usp=sharing
+    * [YouTube Video](https://www.youtube.com/watch?v=moaGidO3eA4)
 
 * Andrew Rodland, **Fatpack it! Full-featured Perl apps in a single file** (Tuesday, June 19, 2:30 pm)
     * [Slides (HTML): http://cleverdomain.org/yapc2018/](http://cleverdomain.org/yapc2018/)
