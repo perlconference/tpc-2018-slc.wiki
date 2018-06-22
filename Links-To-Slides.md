@@ -7,7 +7,6 @@
   * [Text (PDF): http://thenceforward.net/perl/yapc/TPC-NA-2018/test-against-dev.pdf](http://thenceforward.net/perl/yapc/TPC-NA-2018/test-against-dev.pdf)
 
 * Charles McGarvey, **Event-driven programming in Perl** (Monday, June 18, 2:00 pm)
-
   * [Slides (HTML): https://chazmcgarvey.github.io/talk-event-driven-programming-in-perl](https://chazmcgarvey.github.io/talk-event-driven-programming-in-perl)
 
 * Michael Conrad, **Building the Graphics of the DeLorean Digital Dash** (Monday, June 18, 3:00 pm)
@@ -38,3 +37,6 @@
 
 * Joelle Tori Maslak, **Open Up Your Open Source Module** (Tuesday, Lightning Talk)
     * Slides (PDF/PPTX): https://github.com/jmaslak/OpenYourOpenSourceSlides
+
+* Charles McGarvey, **Bring Your Own User-Agent** (Wednesday, Lightning Talk)
+    * [Slides (HTML): https://chazmcgarvey.github.io/talk-bring-your-own-user-agent](https://chazmcgarvey.github.io/talk-bring-your-own-user-agent)
