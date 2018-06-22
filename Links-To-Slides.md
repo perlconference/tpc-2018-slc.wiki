@@ -12,10 +12,10 @@
 
   * [Slides (HTML): https://www.nrdvana.net/presentations/tpc-na-2018/slides.html](https://www.nrdvana.net/presentations/tpc-na-2018/slides.html)
 
-* Bruce Gray (Util), Perl 6 and the Emergent Program.* (Tuesday, June 19, 9:00 am)
+* Bruce Gray (Util), **Perl 6 and the Emergent Program** (Tuesday, June 19, 9:00 am)
     * http://hack.p6c.org/~util/talks/TPC_-_The_Perl_Conference/
 
-* Nicolas R XS by example
+* Nicolas R (atoomic), **XS by example** (Tuesday, June 19, 9:00 am)
     * (https://t.co/6dGuezBbJr?amp=1)
 
 * Andrew Rodland, **Fatpack it! Full-featured Perl apps in a single file** (Tuesday, June 19, 2:30 pm)
@@ -30,5 +30,5 @@
 * Sterling Hanenkamp, **Raspberry Pi + Arduino + Perl 6 = Fewer Interruptions**
     * Slides (PDF): https://drive.google.com/file/d/100m8WstEhQt--m3_OuYe7CaIj_FyY0aB/view?usp=sharing
 
-* Promises and more in Perl 6
+* Wil Coleda, **Promises and more in Perl 6** (Tuesday, June 19, 10:10 am)
     * Slides (PDF): https://drive.google.com/file/d/10ZjQVKuSnd0Z9lyWDDLdPHDIaI_t9ZMM/view?usp=sharing
