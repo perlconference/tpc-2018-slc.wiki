@@ -25,6 +25,7 @@
 
 * Bruce Gray (Util), **Perl 6 and the Emergent Program** (Tuesday, June 19, 9:00 am)
     * http://hack.p6c.org/~util/talks/TPC_-_The_Perl_Conference/
+    * [YouTube Video](https://www.youtube.com/watch?v=DJCp6k1ts3g)
 
 * Nicolas R (atoomic), **XS by example** (Tuesday, June 19, 9:00 am)
     * (https://t.co/6dGuezBbJr?amp=1)
