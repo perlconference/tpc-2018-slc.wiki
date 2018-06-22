@@ -38,5 +38,8 @@
 * Joelle Tori Maslak, **Open Up Your Open Source Module** (Tuesday, Lightning Talk)
     * Slides (PDF/PPTX): https://github.com/jmaslak/OpenYourOpenSourceSlides
 
+* Randal L. Schwartz **Building performant and beautiful mobile apps with Flutter** (Tuesday, Lightning Talk)
+    * Screencast: https://www.youtube.com/watch?v=1yVirDSSpIU
+
 * Charles McGarvey, **Bring Your Own User-Agent** (Wednesday, Lightning Talk)
     * [Slides (HTML): https://chazmcgarvey.github.io/talk-bring-your-own-user-agent](https://chazmcgarvey.github.io/talk-bring-your-own-user-agent)
