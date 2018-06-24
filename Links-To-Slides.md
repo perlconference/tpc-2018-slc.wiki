@@ -47,9 +47,6 @@
     * [Slides (HTML): https://chazmcgarvey.github.io/talk-bring-your-own-user-agent](https://chazmcgarvey.github.io/talk-bring-your-own-user-agent)
 
 * Steve Lembark, 
-* **Lies, Damn Lies & Benchmarks** 
-  * [Slides: https://www.slideshare.net/lembark/effective-benchmarks](https://www.slideshare.net/lembark/effective-benchmarks)
-
-* **Metadata Driven Testing **
-* [Slides: https://www.slideshare.net/lembark/metadatadriven-testing](https://www.slideshare.net/lembark/metadatadriven-testing)
+* Lies, Damn Lies & Benchmarks [Slides: https://www.slideshare.net/lembark/effective-benchmarks](https://www.slideshare.net/lembark/effective-benchmarks)
+* Metadata Driven Testing [Slides: https://www.slideshare.net/lembark/metadatadriven-testing](https://www.slideshare.net/lembark/metadatadriven-testing)
 
