@@ -50,6 +50,6 @@
 
   * [Slides: https://www.slideshare.net/lembark/effective-benchmarks](https://www.slideshare.net/lembark/effective-benchmarks)
 
-**Metadata Driven Testing **
+* **Metadata Driven Testing **
 * [Slides: https://www.slideshare.net/lembark/metadatadriven-testing](https://www.slideshare.net/lembark/metadatadriven-testing)
 
