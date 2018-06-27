@@ -37,6 +37,10 @@
     * Slides (PDF): https://drive.google.com/file/d/10ZjQVKuSnd0Z9lyWDDLdPHDIaI_t9ZMM/view?usp=sharing
     * [YouTube Video](https://www.youtube.com/watch?v=moaGidO3eA4)
 
+* Scott Lee, **Writing Testable Code** (Tuesday, June 19, 10:10 am)
+    * Slides (PDF): https://www.dropbox.com/s/65eg1s5eme1aojh/WritingTestableCode.pdf?dl=0
+    * Slides (PPTX): https://www.dropbox.com/s/rd4xr01pk1cx01p/WritingTestableCode.pptx?dl=0
+
 * Graham TerMarsch, **Red Wunz Go Fasta** (Tuesday, June 19, 1:30pm)
     * Slides (Google): https://docs.google.com/presentation/d/1a4K4edUoRr0F5aCfgy4Eouk30Mlfz66wIGQjMVDp9dA
 
