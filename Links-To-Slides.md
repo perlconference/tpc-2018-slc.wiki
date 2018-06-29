@@ -19,6 +19,10 @@
 * Joelle Tori Maslak, **You're Not Wanted Here** (Monday, June 18, 4:10 PM)
     * Slides (PDF/PPTX): https://github.com/jmaslak/YourNotWantedHereSlides-TPCiSLC2018
 
+* John SJ Anderson, **An Introduction to Git (even for non-developers)** (Monday, June 18, 4:10 PM)
+    * Slides: https://www.slideshare.net/genehackdotorg/an-introduction-to-git-even-for-nondevelopers
+    * [YouTube video](https://www.youtube.com/watch?v=PuSFqiDm0YU)
+
 * Sterling Hanenkamp, **Raspberry Pi + Arduino + Perl 6 = Fewer Interruptions** (Monday, June 18, 4:10 PM)
     * Slides (PDF): https://drive.google.com/file/d/100m8WstEhQt--m3_OuYe7CaIj_FyY0aB/view?usp=sharing
 
@@ -44,6 +48,9 @@
 * Graham TerMarsch, **Red Wunz Go Fasta** (Tuesday, June 19, 1:30pm)
     * Slides (Google): https://docs.google.com/presentation/d/1a4K4edUoRr0F5aCfgy4Eouk30Mlfz66wIGQjMVDp9dA
 
+* John SJ Anderson, **You got chocolate in my peanut butter! .NET on Mac & Linux** (Tuesday, June 19, 1:30pm)
+    * Slides: https://www.slideshare.net/genehackdotorg/you-got-chocolate-in-my-peanut-butter-net-on-mac-linux
+
 * Andrew Rodland, **Fatpack it! Full-featured Perl apps in a single file** (Tuesday, June 19, 2:30 pm)
     * [Slides (HTML): http://cleverdomain.org/yapc2018/](http://cleverdomain.org/yapc2018/)
 
@@ -52,6 +59,9 @@
 
 * Randal L. Schwartz **Building performant and beautiful mobile apps with Flutter** (Tuesday, Lightning Talk)
     * Screencast: https://www.youtube.com/watch?v=1yVirDSSpIU
+
+* John SJ Anderson, **A static site generator should be your next language learning project** (Wednesday, June 20, 11:10am)
+    * Slides: https://www.slideshare.net/genehackdotorg/a-static-site-generator-should-be-your-next-language-learning-project-102735232
 
 * Charles McGarvey, **Bring Your Own User-Agent** (Wednesday, Lightning Talk)
     * [Slides (HTML): https://chazmcgarvey.github.io/talk-bring-your-own-user-agent](https://chazmcgarvey.github.io/talk-bring-your-own-user-agent)
