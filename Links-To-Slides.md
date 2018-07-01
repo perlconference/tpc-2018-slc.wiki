@@ -1,5 +1,7 @@
 (sorted chronologically)
 
+* VM (Vicky) Brasseur, **The Importance of Ecosystem** (Monday, June 18, 09:00)
+  * [Slides and Video: https://archive.org/details/yatpc2018-ecosystem](https://archive.org/details/yatpc2018-ecosystem)
 * James E Keenan, **Testing CPAN against the Perl 5 Core Distribution: Where Do We Stand?** (Monday, June 18, 1:30 pm)
 
   * [Slides: http://thenceforward.net/perl/yapc/TPC-NA-2018/slides/](http://thenceforward.net/perl/yapc/TPC-NA-2018/slides/)
@@ -71,4 +73,3 @@
   [Slides: https://www.slideshare.net/lembark/effective-benchmarks](https://www.slideshare.net/lembark/effective-benchmarks)
   * Metadata Driven Testing
   [Slides: https://www.slideshare.net/lembark/metadatadriven-testing](https://www.slideshare.net/lembark/metadatadriven-testing)
-
