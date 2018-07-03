@@ -32,6 +32,9 @@
     * Slides with speaker notes (PDF): [YAPC (shorter) version](https://www.dropbox.com/s/y2t25zpabs2j2ex/Making%20Dates%20Easy%28er%29%20in%20Perl%20%5BYAPC%20version%5D.pdf?dl=0)
     * Slides with speaker notes (PDF): [long (unabridged) version](https://www.dropbox.com/s/9pyrgp316eym5xn/Making%20Dates%20Easy%28er%29%20in%20Perl%20%5Blong%20version%5D.pdf?dl=0)
 
+* Dave Jacoby, **Care and Feeding of Your User Group** (Monday, June 18, 5:10 PM)
+    * [YouTube Video](https://www.youtube.com/watch?v=l4DiOu84qs8)
+
 * Bruce Gray (Util), **Perl 6 and the Emergent Program** (Tuesday, June 19, 9:00 am)
     * http://hack.p6c.org/~util/talks/TPC_-_The_Perl_Conference/
     * [YouTube Video](https://www.youtube.com/watch?v=DJCp6k1ts3g)
